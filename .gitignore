@@ -1,0 +1,22 @@
+# Maxfiy: bot tokeni
+.env
+
+# Foydalanuvchilar, to'lovlar va VIP ma'lumotlari — repoga yuklanmaydi
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Bot ishlash paytidagi holat fayllari
+inline_media.json
+inline_media.json.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
